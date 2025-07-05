@@ -27,6 +27,7 @@ $\frac{2d}{\frac{3d}{20}}$
 which equates to,
 
 $$\frac{40}{3} mph$$
+
 ---
 
 ### Circular Motion
