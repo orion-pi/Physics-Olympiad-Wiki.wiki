@@ -1,1 +1,1 @@
-Welcome to the Physics-Olympiad-Wiki wiki!
+Welcome to the Physics Olympiad wiki!
