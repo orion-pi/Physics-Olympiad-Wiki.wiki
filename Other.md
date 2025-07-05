@@ -1,4 +1,4 @@
-## Error Propogation
+## Error Propagation
 
 ### Addition or subtraction
 for $x=a+b-c$
